@@ -28,12 +28,66 @@ a:hover{
     list-style-type: decimal;
 }
 
-ul {
+.table-center {
     display: flex;
     align-items: center;
     flex-direction: column;
 }
-
-li {
+.table-center th {
+    padding: 13px;
+}
+td {
     margin: 10px 0;
+}
+
+.table-header {
+    border: 1px solid black;
+    padding: 10px 50px 10px 50px;
+    border-radius: 10px 10px 0 0;
+}
+
+.input-field {
+    padding: 4px;
+    border-radius: 7px;
+    border: 0.5px solid #b4b2b2a6;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+
+.form-options {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.form-div {
+    border: 0.5px solid #353232a6 ;
+    padding: 20px 60px 60px 60px;
+    border-radius: 10px;
+}
+
+.form-title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-fields {
+    display: flex;
+    gap: 4px;
+}
+
+.table-body {
+    border-left: 0.5px solid #353232a6;
+    border-right: 0.5px solid #353232a6;
 }
